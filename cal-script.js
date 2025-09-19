@@ -5,6 +5,9 @@ function displayValue(val) {
 function clearDisplay(){
     document.getElementById("display").value = "";
 }
+
+//use eval to calculate the expression
+
 function calculate() {
     var userInput = document.getElementById("display").value;
     var result =eval(userInput);
